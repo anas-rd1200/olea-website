@@ -1,47 +1,56 @@
 [
     {
-        "product_name": "Une Plante",
-        "product_desc": "C'est une plante!",
-        "price": 49.99,
-        "image_url": "../resources/images/Products/Plant1.jpg",
+        "product_name": "Huile d'Olive Extra Vierge",
+        "product_desc": "Pressée à froid, issue des meilleures olives du terroir marocain.",
+        "price": 89.00,
+        "image_url": "../resources/images/Products/Oil1.jpg",
         "category": "1",
-        "stock": 7,
+        "stock": 40,
         "in_stock": true
     },
     {
-        "product_name": "Une Autre Plante",
-        "product_desc": "C'est une autre plante!",
-        "price": 39.99,
-        "image_url": "../resources/images/Products/Plant2.jpg",
+        "product_name": "Huile d'Olive Infusée à l'Ail",
+        "product_desc": "Un mariage subtil entre l'huile d'olive pure et l'ail doré.",
+        "price": 105.00,
+        "image_url": "../resources/images/Products/Oil2.jpg",
         "category": "1",
-        "stock": 67,
+        "stock": 25,
         "in_stock": true
     },
     {
-        "product_name": "Pot",
-        "product_desc": "C'est un pot!",
-        "price": 24.99,
-        "image_url": "../resources/images/Products/Pot1.jpg",
+        "product_name": "Huile d'Olive Bio du Maroc",
+        "product_desc": "Certifiée biologique, cultivée sans pesticides dans les plaines d'Ourika.",
+        "price": 129.00,
+        "image_url": "../resources/images/Products/Oil3.jpg",
+        "category": "1",
+        "stock": 15,
+        "in_stock": true
+    },
+    {
+        "product_name": "Huile d'Argan Pure",
+        "product_desc": "L'or liquide du Maroc, extrait artisanalement des noix d'arganier.",
+        "price": 149.00,
+        "image_url": "../resources/images/Products/Oil4.jpg",
         "category": "2",
-        "stock": 69,
+        "stock": 20,
         "in_stock": true
     },
     {
-        "product_name": "Pot Rose",
-        "product_desc": "C'est un pot, mais rose!",
-        "price": 67.99,
-        "image_url": "../resources/images/Products/Pot2.jpg",
+        "product_name": "Huile de Nigelle",
+        "product_desc": "Connue sous le nom de Habba Sawda, aux vertus reconnues depuis des siècles.",
+        "price": 95.00,
+        "image_url": "../resources/images/Products/Oil5.jpg",
         "category": "2",
         "stock": 0,
         "in_stock": false
     },
     {
-        "product_name": "Pelle pour Plantes",
-        "product_desc": "C'est une pelle pour les plantes!",
-        "price": 14.99,
-        "image_url": "../resources/images/Products/Trowel.jpg",
+        "product_name": "Huile de Coco Vierge",
+        "product_desc": "Pure et non raffinée, idéale en cuisine comme en soin naturel.",
+        "price": 110.00,
+        "image_url": "../resources/images/Products/Oil6.jpg",
         "category": "2",
-        "stock": 42,
+        "stock": 33,
         "in_stock": true
     }
 ]

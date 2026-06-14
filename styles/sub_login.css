@@ -1,13 +1,13 @@
 :root {
-    --dark-emerald: #26682bff;
-    --moss-green: #4eb65cff;
-    --bright-snow: #faf8f8ff;
-    --grey-snow: #faf8f8a0;
-    --charcoal: #5c5e5dff;
-    --dark-coffee: #381d0bff;
-    --cinnamon-wood: #ac6c45ff;
-    --orangey-yellow: #f7bc19ff;
-    --redish-orange: #f73e19ff;
+    --deep-olive: #2c3a1e;
+    --olive-mid: #4a5e32;
+    --golden-oil: #c8922a;
+    --warm-amber: #e8b96a;
+    --parchment: #f5efe0;
+    --aged-paper: #f5efe0a0;
+    --bark-brown: #3d2410;
+    --terracotta: #a85c38;
+    --cream-white: #fdf8f0;
 }
 
 body {
@@ -29,13 +29,13 @@ body::before {
 }
 
 #main-theme {
-    background: var(--dark-emerald);
+    background: var(--deep-olive);
 }
 
 .toast {
-    font-family: 'Zalando Sans Expanded', sans-serif;
-    font-weight: 500;
-    color: var(--bright-snow);
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    color: var(--cream-white);
     position: fixed;
     left: 50%;
     transform: translate(-50%, -150%);
@@ -43,21 +43,21 @@ body::before {
     padding: 15px;
     border-radius: 10px;
     opacity: 0;
-    transition: transform 0.3s ease opacity 0.9s ease-out;
+    transition: transform 0.3s ease, opacity 0.9s ease-out;
     z-index: 10000;
-    background: var(--moss-green);
+    background: var(--golden-oil);
     display: inline-block;
 }
 
-.toast-success { background: var(--moss-green); }
-.toast-error { background: var(--redish-orange); }
-.toast-warning { background: var(--orangey-yellow); }
+.toast-success { background: var(--olive-mid); }
+.toast-error { background: var(--terracotta); }
+.toast-warning { background: var(--warm-amber); }
 
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: var(--bright-snow);
+    color: var(--parchment);
     padding: 10px 20px;
     height: 70px;
     width: 100%;
@@ -95,7 +95,7 @@ body::before {
 }
 
 .nav-link.active {
-    color: var(--grey-snow);
+    color: var(--aged-paper);
 }
 
 .nav-links a {
@@ -120,10 +120,9 @@ body::before {
 }
 
 .nav-link {
-    font-family: "Zalando Sans Expanded", sans-serif;
-    font-weight: bold;
-    color: var(--bright-snow);
-
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    color: var(--parchment);
 }
 
 .dropdown {
@@ -150,8 +149,8 @@ body::before {
     position: absolute;
     top: calc(100% + 10px);
     right: 0;
-    background: var(--dark-emerald);
-    border: 2px solid var(--moss-green);
+    background: var(--deep-olive);
+    border: 2px solid var(--golden-oil);
     border-radius: 8px;
     min-width: 160px;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
@@ -162,18 +161,18 @@ body::before {
 }
 
 .dropdown-menu a {
-    color: var(--bright-snow);
+    color: var(--parchment);
     padding: 12px 16px;
     text-decoration: none;
     display: inline-block;
     width: 100%;
-    font-family: 'Zalando Sans Expanded', sans-serif;
-    font-weight: 600;
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
     transition: all 0.3s ease;
 }
 
 .dropdown-menu a:hover {
-    color: hsl(from var(--bright-snow) h s l/0.7);
+    color: var(--warm-amber);
 }
 
 .dropdown:hover .dropdown-menu {
@@ -193,7 +192,7 @@ body::before {
     display: block;
     width: 18px;
     height: 3px;
-    background: hsl(from var(--bright-snow) h s l/0.9);
+    background: hsl(from var(--parchment) h s l / 0.9);
     border-radius: 3px;
     transition: transform 0.3s ease, margin-left 0.3s ease;
 }
@@ -229,7 +228,7 @@ body::before {
     left: 0;
     width: 100%;
     height: 100vh;
-    background: hsl(from var(--charcoal) h s l / 0.5);
+    background: hsl(from var(--bark-brown) h s l / 0.75);
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -244,16 +243,16 @@ body::before {
 }
 
 .mobile-menu a {
-    font-family: 'Zalando Sans Expanded', sans-serif;
-    font-weight: bold;
-    color: var(--bright-snow);
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    color: var(--parchment);
     text-decoration: none;
     font-size: 1.5rem;
     transition: color 0.3s ease;
 }
 
 .mobile-menu a:hover {
-    color: hsl(from var(--bright-snow) h s l/0.7);
+    color: var(--warm-amber);
 }
 
 @media (max-width: 730px) {
@@ -293,12 +292,11 @@ body::before {
     margin-bottom: 10px;
 }
 
-
 .container .top .header {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 900;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
     font-size: 2rem;
-    color: var(--bright-snow);
+    color: var(--parchment);
     margin: 0;
     transform: translateY(60px);
 }
@@ -323,9 +321,9 @@ body::before {
 }
 
 .container .middle .form label {
-    font-family: 'Quicksand', sans-serif;
-    font-weight: 600;
-    color: var(--bright-snow);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    color: var(--parchment);
     margin-bottom: 5px;
     display: block;
 }
@@ -334,11 +332,11 @@ body::before {
 .container .middle .form textarea {
     width: calc(100% - 24px);
     padding: 12px;
-    border: 2px solid var(--moss-green);
+    border: 2px solid var(--golden-oil);
     border-radius: 8px;
-    background: hsl(from var(--dark-emerald) h s l / 0.5);
-    color: var(--bright-snow);
-    font-family: 'Quicksand', sans-serif;
+    background: hsl(from var(--deep-olive) h s l / 0.5);
+    color: var(--parchment);
+    font-family: 'DM Sans', sans-serif;
     font-size: 1rem;
     box-sizing: border-box;
 }
@@ -346,21 +344,21 @@ body::before {
 .container .middle .form input:focus,
 .container .middle .form textarea:focus {
     outline: none;
-    border: var(--moss-green);
-    box-shadow: 0 0 0 3px hsl(from var(--moss-green) h s l / 0.2);
+    border-color: var(--warm-amber);
+    box-shadow: 0 0 0 3px hsl(from var(--golden-oil) h s l / 0.2);
 }
 
 #sub-button {
     padding: 14px 32px;
-    background: var(--moss-green);
-    color: var(--dark-emerald);
+    background: var(--golden-oil);
+    color: var(--cream-white);
     border: none;
     border-radius: 8px;
-    font-family: 'Zalando Sans Expanded', sans-serif;
-    font-weight: bold;
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
     font-size: 1rem;
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
     margin-top: 10px;
     backface-visibility: hidden;
     -webkit-font-smoothing: antialiased;
@@ -369,22 +367,22 @@ body::before {
 }
 
 #sub-button:hover {
-    background: var(--cinnamon-wood);
+    background: var(--terracotta);
     transform: scale(1.05);
     will-change: transform;
 }
 
 #sub-button:active {
-    transform: scale(0.98);
+    transform: scale(0.97);
 }
 
 #copyright {
     position: absolute;
     bottom: 0;
     margin-bottom: 1%;
-    color: var(--bright-snow);
-    font-family: "SN Pro", sans-serif;
-    font-weight: lighter;
+    color: var(--parchment);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
     width: 100%;
     text-align: center;
 }
@@ -393,7 +391,7 @@ body::before {
     position: fixed;
     aspect-ratio: 1 / 1;
     width: 600px;
-    background: radial-gradient(circle, hsl(from var(--bright-snow) h s l / 0.2) 0%, hsl(from var(--bright-snow) h s l / 0.15) 20%, transparent 70%);
+    background: radial-gradient(circle, hsl(from var(--warm-amber) h s l / 0.15) 0%, hsl(from var(--golden-oil) h s l / 0.10) 20%, transparent 70%);
     filter: blur(20px);
     pointer-events: none;
     z-index: 1;

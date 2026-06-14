@@ -10,9 +10,14 @@ function getCredentials(email, pass) {
         console.log("User does not exist!");
         showToast('Erreur de connexion', 'error', 4000);
     } else {
-        sessionStorage.setItem("Connected", "1");
-        console.log("Connecter!");
-        showToast('Connecter!', 'success', 4000);
+        if (sessionStorage.getItem("Connected") === "0") {
+            sessionStorage.setItem("Connected", "1");
+            console.log("Connecté!");
+            showToast('Connecté!', 'success', 4000);
+        } else {
+            console.log("Already Connected!");
+            showToast('Déja connecté', 'warning', 4000);
+        }
     }
 }
 
